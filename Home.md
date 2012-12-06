@@ -1,1 +1,4 @@
-Welcome to the AvocadoDB-PHP wiki!
+Welcome to the ArangoDB-PHP wiki!
+
+
+
