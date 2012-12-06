@@ -1,4 +1,5 @@
 Welcome to the ArangoDB-PHP wiki!
+<br><br>
 
 [Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)
 
