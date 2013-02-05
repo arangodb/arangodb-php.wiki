@@ -11,6 +11,7 @@ Welcome to the ArangoDB-PHP wiki!
 
 [Changelog of the devel branch](https://github.com/triAGENS/ArangoDB-PHP/blob/devel/CHANGELOG)
 
-Supported PHP versions:
+<br>
+**Supported PHP versions:**
 
-The client is tested on [Travis-CI](https://travis-ci.org/triAGENS/ArangoDB-PHP) and runs happily on 5.3 through 5.5.
+The client is tested on [Travis-CI](https://travis-ci.org/triAGENS/ArangoDB-PHP) and runs happily on PHP 5.3, 5.4 and 5.5.
