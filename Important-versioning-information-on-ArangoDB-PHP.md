@@ -8,5 +8,5 @@ That means that:
 - ArangoDB-PHP 1.2 is in par with the functionality of ArangoDB 1.2
 etc...
 
-Notice: The third level number of the version is not associated to ArangoDB's third level number, as it states minor updates, bugfixes, patches, etc.
+Notice: The third level number of the version is not associated to ArangoDB's third level number, as it states minor updates, bugfixes and patches to the client itself.
 
