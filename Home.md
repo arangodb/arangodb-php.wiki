@@ -1,7 +1,9 @@
 Welcome to the ArangoDB-PHP wiki!
 <br><br>
+[Follow us on Twitter @arangodbphp to receive updates on the php driver](https://twitter.com/arangodbphp)
 
-[Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)
+<br>
+**[Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)**
 
 <br>
 **Changelogs:**
