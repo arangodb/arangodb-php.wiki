@@ -12,6 +12,7 @@ Welcome to the ArangoDB-PHP wiki!
 - [Installing the PHP client](#installing)
  - [Using packagist/composer](#using_packagist)
  - [Cloning the git repository](#cloning_git)
+- [How to use the PHP client](https://github.com/triAGENS/ArangoDB-PHP/wiki/How-to-use-the-PHP-client)
 - [Supported PHP versions](#supported_php_version)
 - [Changelogs](#changelogs)
 
@@ -151,4 +152,3 @@ The client is tested on [Travis-CI](https://travis-ci.org/triAGENS/ArangoDB-PHP)
 [Changelog of the master branch](https://github.com/triAGENS/ArangoDB-PHP/blob/master/CHANGELOG)
 
 [Changelog of the devel branch](https://github.com/triAGENS/ArangoDB-PHP/blob/devel/CHANGELOG)
-
