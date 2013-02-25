@@ -1,5 +1,5 @@
 Welcome to the ArangoDB-PHP wiki!
-<br><br>
+<br>
 
 ##### Table of Contents
 - [Read this first](#read_this_first)
@@ -13,6 +13,7 @@ Welcome to the ArangoDB-PHP wiki!
 
 
 <a name="read_this_first"/a>
+<br>
 
 # Read this first
 
