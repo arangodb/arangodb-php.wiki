@@ -1,13 +1,8 @@
 Welcome to the ArangoDB-PHP wiki!
 <br><br>
-[Follow us on Twitter @arangodbphp to receive updates on the php driver](https://twitter.com/arangodbphp)
 
-<br>
-**[Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)**
-<br>
-<br>
 ##### Table of Contents
-
+- [Read this first](#read_this_first)
 - [Description](#description)
 - [Installing the PHP client](#installing)
  - [Using packagist/composer](#using_packagist)
@@ -16,7 +11,28 @@ Welcome to the ArangoDB-PHP wiki!
 - [Supported PHP versions](#supported_php_version)
 - [Changelogs](#changelogs)
 
+
+<a name="read_this_first"/a>
+
+# Read this first
+
+**[Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)**
+<br>
+
+**Have a question about ArangoDB-PHP? Check for already answered [ArangoDB-PHP questions at Stackoverflow](http://stackoverflow.com/questions/tagged/arangodb-php) or ask your own.**
+
+BTW: You can also check [ArangoDB generic questions at Stackoverflow](http://stackoverflow.com/questions/tagged/arangodb) or ask your own.
+<br>
+
+Check the [Supported PHP versions](#supported_php_version) and the [Changelogs](#changelogs)
+<br>
+
+[Follow us on Twitter @arangodbphp to receive updates on the php driver](https://twitter.com/arangodbphp)
+
 <a name="description"/a>
+
+<br>
+<br>
 
 # Description
 
