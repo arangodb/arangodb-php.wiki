@@ -6,6 +6,7 @@
 - [Updating a document](#updating_document)
 - [Deleting a document](#deleting_document)
 - [Dropping a collection](#dropping_collection)
+- [Executing an AQL statement](#executing_statement)
 - [Putting it all together](#alltogether)
 
 
@@ -32,6 +33,8 @@ In order to use ArangoDB, you need to specify the connection options. We do so b
     use triagens\ArangoDb\ClientException as ArangoClientException;
     use triagens\ArangoDb\ServerException as ArangoServerException;
     use triagens\ArangoDb\UpdatePolicy as ArangoUpdatePolicy;
+    use triagens\ArangoDb\Statement as ArangoStatement;
+    use triagens\ArangoDb\Cursor as ArangoCursor;
 
     // set up some basic connection options
     $connectionOptions = array(
@@ -279,6 +282,37 @@ To delete an existing collection on the server, use the drop() method of the Col
     $result = $handler->drop('users');
     var_dump($result);
 
+
+
+<a name="executing_statement"/a>
+## Executing an AQL statement
+
+To execute an arbitrary AQL query, use the Statement class. Executing a statement will result in a cursor, and that cursor can be used for iterating over the individual values in the result.
+
+    $statement = new Statement($connection, array("query" => "FOR e IN example RETURN e"));
+    $cursor = $statement->execute();
+    var_dump($cursor->getAll());
+
+By default, the ArangoDB-PHP client will assume that a statement produces a list of documents and thus the cursor will try to create a document from each individual result part returned. 
+
+In the above example, the call to `getAll()` will produce a list of documents, and the list will contain as many documents as there were in the result.
+
+If the result of the query is not a list of documents, this approach will fail. Here is an example query that does not produce a list of documents, but a list of scalars:
+
+    $statement = new Statement($connection, array("query" => "RETURN [ 1, 2, 3 ]"));
+    $cursor = $statement->execute();
+    var_dump($cursor->getAll()); // will fail!
+
+When calling the `getAll()` method, an attempt will be made to turn `1` into a `Document` object, and this will end up in a fatal error.
+
+To process such type of result, you need to explicitly specify an option when setting up the statement:
+
+    $statement = new Statement($connection, array("query" => "RETURN [ 1, 2, 3 ]"), "_flat" => true);
+    $cursor = $statement->execute();
+    var_dump($cursor->getAll()); // works!
+
+Now the result will contain the list of scalars, without any attempts to turn them into `Document` objects.
+Here's an example query that will
 
 <a name="alltogether"/a>
 ## Putting it all together
