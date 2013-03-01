@@ -1,3 +1,5 @@
+![ArangoDB-PHP Logo](http://www.arangodb.org/wp-content/uploads/2013/03/logo_arangodbphp_trans.png)
+
 Welcome to the ArangoDB-PHP wiki!
 <br>
 
