@@ -14,7 +14,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
 <br>
 <br>
 
-<a name="interoperability matrix"></a>
+<a name="interoperability_matrix"></a>
 
 ##ArangoDB-PHP Client to ArangoDB Server interoperability matrix##
 
