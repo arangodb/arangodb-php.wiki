@@ -10,3 +10,47 @@ etc...
 
 Notice: The third level number of the version is not associated to ArangoDB's third level number, as it states minor updates, bugfixes and patches to the client itself.
 
+
+<br>
+<br>
+
+<a name="interoperability matrix"></a>
+
+##ArangoDB-PHP Client to ArangoDB Server interoperability matrix##
+
+
+
+###Current Versions (1.2.x)
+
+<table>
+  <tr>
+    <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
+  </tr>
+  <tr>
+    <td>1.2.0</td><td>1.2.0 through 1.2.1</td><td></td>
+  </tr>
+  <tr>
+    <td>1.2.1</td><td>1.2.2 through 1.2.3</td><td>This client version provides support for ArangoDB's autoincrement functionality. (ArangoDB Version 1.2.2+)</td>
+  </tr>
+
+</table>  
+<br>
+---
+
+###Older Versions
+
+
+<table>
+  <tr>
+    <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="100%">Comments</th>
+  </tr>
+  <tr>
+    <td>1.0.0</td><td>1.0.0 through 1.0.4</td><td></td>
+  </tr>
+  <tr>
+    <td>1.0.1</td><td>1.0.0 through 1.0.4</td><td></td>
+</tr>
+  <tr>
+    <td>1.1.0</td><td>1.1.0 through 1.1.3</td><td></td>
+  </tr>
+</table>
