@@ -26,9 +26,8 @@ Notice: The third level number of the version is not associated to ArangoDB's th
     <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
   </tr>
   <tr>
-    <td>1.3.0</td><td>1.3.0</td><td></td>
+    <td>1.3.0</td><td>1.3.0</td><td>Provides support for Transactions, Auto-Increment, AQL User Functions and the new statistics interface.</td>
   </tr>
-</table>
 </table>  
 <br>
 
