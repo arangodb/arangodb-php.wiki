@@ -19,18 +19,16 @@ Notice: The third level number of the version is not associated to ArangoDB's th
 
 
 
-### Current Versions (1.2.x)
+### Current Versions (1.3.x)
 
 <table>
   <tr>
     <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
   </tr>
   <tr>
-    <td>1.2.0</td><td>1.2.0 through 1.2.1</td><td></td>
+    <td>1.3.0</td><td>1.3.0</td><td></td>
   </tr>
-  <tr>
-    <td>1.2.1</td><td>1.2.2 through 1.2.3</td><td>This client version provides support for ArangoDB's autoincrement functionality. (ArangoDB Version 1.2.2+)</td>
-  </tr>
+</table>
 </table>  
 <br>
 
@@ -39,14 +37,14 @@ Notice: The third level number of the version is not associated to ArangoDB's th
 
 
 
-### Development Versions (1.3.devel)
+### Development Versions (1.4.devel)
 
 <table>
   <tr>
     <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
   </tr>
   <tr>
-    <td>1.3.devel</td><td>1.3.devel</td><td></td>
+    <td>1.4.devel</td><td>1.4.devel</td><td></td>
   </tr>
 </table>
 <br>
@@ -70,9 +68,14 @@ Notice: The third level number of the version is not associated to ArangoDB's th
   <tr>
     <td>1.1.0</td><td>1.1.0 through 1.1.3</td><td></td>
   </tr>
+  <tr>
+    <td>1.2.0</td><td>1.2.0 through 1.2.1</td><td></td>
+  </tr>
+  <tr>
+    <td>1.2.1</td><td>1.2.2 through 1.2.3</td><td>This client version provides support for ArangoDB's autoincrement functionality. (ArangoDB Version 1.2.2+)</td>
+  </tr>
 </table>
 
 
 ***
-
 
