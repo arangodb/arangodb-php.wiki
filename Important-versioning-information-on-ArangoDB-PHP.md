@@ -29,7 +29,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
     <td>1.3.0</td><td>1.3.0 through 1.3.3</td><td>Provides support for Transactions, Auto-Increment, AQL User Functions and the new statistics interface.</td>
   </tr>
   <tr>
-    <td>1.3.1</td><td>1.3.0 through 1.3.3</td><td>Provides support for Transactions, Auto-Increment, AQL User Functions and the new statistics interface.</td>
+    <td>1.3.1</td><td>1.3.0 through 1.3.3</td><td>Added Tracer & simple/all API equvalent. Some Performance fixes. improved docs</td>
   </tr>
 </table>  
 <br>
