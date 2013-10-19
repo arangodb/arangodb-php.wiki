@@ -46,7 +46,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
     <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
   </tr>
   <tr>
-    <td>1.4.devel</td><td>1.4.devel</td><td></td>
+    <td>1.4.devel</td><td>1.4.0-beta1, 1.4.0-beta2</td><td></td>
   </tr>
 </table>
 <br>
