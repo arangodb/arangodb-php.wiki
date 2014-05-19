@@ -52,7 +52,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
     <th width="25%">ArangoDB-PHP&nbsp;Version</th><th width="25%">ArangoDB&nbsp;Version</th><th width="50%">Comments</th>
   </tr>
   <tr>
-    <td>1.4.devel</td><td>1.4.0-beta2</td><td>Basic Compatibility has been established by implementing basic API changes from the 1.3.x versions. No new features have been implemented</td>
+    <td>2.1.devel</td><td>2.1.devel</td><td></td>
   </tr>
 </table>
 <br>
