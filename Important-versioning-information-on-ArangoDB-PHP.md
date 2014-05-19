@@ -31,6 +31,12 @@ Notice: The third level number of the version is not associated to ArangoDB's th
   <tr>
     <td>1.3.1</td><td>1.3.0 through 1.3.3</td><td>Added Tracer & simple/all API equvalent. Some Performance fixes. improved docs</td>
   </tr>
+  <tr>
+    <td>1.4.0</td><td>1.4.0 through 1.4.x</td><td>Multi-Database, Traversal API + others</td>
+  </tr>
+  <tr>
+    <td>2.0.0</td><td>2.0.0 through 2.0.x</td><td></td>
+  </tr>
 </table>  
 <br>
 
