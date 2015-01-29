@@ -9,7 +9,7 @@ Welcome to the ArangoDB-PHP wiki!
 - [Installing the PHP client](#installing)
  - [Using packagist/composer](#using_packagist)
  - [Cloning the git repository](#cloning_git)
-- [How to use the PHP client](https://github.com/triAGENS/ArangoDB-PHP/wiki/How-to-use-the-PHP-client)
+- [How to use the PHP client](https://github.com/arangodb/arangodb/wiki/How-to-use-the-PHP-client)
 - [Supported PHP versions](#supported_php_version)
 - [Changelogs](#changelogs)
 
@@ -19,7 +19,7 @@ Welcome to the ArangoDB-PHP wiki!
 
 # Read this first
 
-**[Important versioning information on ArangoDB-PHP](https://github.com/triAGENS/ArangoDB-PHP/wiki/Important-versioning-information-on-ArangoDB-PHP)**
+**[Important versioning information on ArangoDB-PHP](https://github.com/arangodb/arangodb-php/wiki/Important-versioning-information-on-ArangoDB-PHP)**
 <br>
 
 **Have a question about ArangoDB-PHP? Check for already answered [ArangoDB-PHP questions at Stackoverflow](http://stackoverflow.com/questions/tagged/arangodb-php) or ask your own.**
@@ -51,7 +51,7 @@ The autoloader will care about loading additionally required classes on the fly.
 
 The ArangoDB PHP client is an API that allows you to send and retrieve documents from ArangoDB from out of your PHP application. The client library itself is written in PHP and has no further dependencies but just plain PHP 5.3 (or higher).
 
-The client library provides document and collection classes you can use to work with documents and collections in an OO fashion. When exchanging document data with the server, the library internally will use the [HTTP REST interface of ArangoDB](https://github.com/triAGENS/ArangoDB/wiki/OTWP). The library user does not have to care about this fact as all the details of the REST interface are abstracted by the client library.
+The client library provides document and collection classes you can use to work with documents and collections in an OO fashion. When exchanging document data with the server, the library internally will use the [HTTP REST interface of ArangoDB](https://docs.arangodb.com/HttpApi/README.html). The library user does not have to care about this fact as all the details of the REST interface are abstracted by the client library.
 
 <br>
 
@@ -146,13 +146,13 @@ You need to include the generated autoloader file in your project when using the
 
 When preferring this alternative, you need to have a git client installed. To clone the ArangoDB PHP client repository from github, execute the following command in your project directory:
 
-    git clone "https://github.com/triAGENS/ArangoDB-PHP.git"
+    git clone "https://github.com/arangodb/arangodb-php.git"
 
 
-This will create a subdirectory ArangoDB-PHP in your current directory. It contains all the files of the client library. It also includes a dedicated autoloader that you can use for autoloading the client libraries class files.
+This will create a subdirectory `arangodb-php` in your current directory. It contains all the files of the client library. It also includes a dedicated autoloader that you can use for autoloading the client libraries class files.
 To invoke this autoloader, add the following line to your PHP files that will use the library:
 
-    require 'ArangoDB-PHP/autoload.php';
+    require 'arangodb-php/autoload.php';
 
 
 The ArangoDB PHP client's autoloader will only care about its own class files and will not handle any other files. That means it is fully nestable with other autoloaders.
@@ -161,13 +161,5 @@ The ArangoDB PHP client's autoloader will only care about its own class files an
 <a name="supported_php_version"/a>
 ## Supported PHP versions:
 
-The client is tested on [Travis-CI](https://travis-ci.org/triAGENS/ArangoDB-PHP) and runs happily on PHP 5.3, 5.4 and 5.5.
+The client is tested on [Travis-CI](https://travis-ci.org/arangodb/arangodb-php) and runs happily on PHP 5.3, 5.4, 5.5, 5.6 and HHVM.
 
-<br>
-
-<a name="changelogs"/a>
-## Changelogs:
-
-[Changelog of the master branch](https://github.com/triAGENS/ArangoDB-PHP/blob/master/CHANGELOG)
-
-[Changelog of the devel branch](https://github.com/triAGENS/ArangoDB-PHP/blob/devel/CHANGELOG)
