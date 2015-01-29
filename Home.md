@@ -83,7 +83,7 @@ Then, use composer's init command to define the initial dependencies for your pr
     php ../composer.phar init
 
 This will fire up composer's interactive config generator. It will ask you several questions, and the below example shows how you can answer them. Most questions have reasonable default settings and you can should use the defaults whenever you're unsure.
-When asked for a package name, type ## triagens/Arango. This is the package name for the ArangoDB PHP client. When being asked for a package number (package ##), you can either use dev-master (latest version) or one of the designated tagged versions.
+When asked for a package name, type ## triagens/arangodb. This is the package name for the ArangoDB PHP client. When being asked for a package number (package ##), you can either use dev-master (latest version) or one of the designated tagged versions.
 
     Welcome to the Composer config generator
 
