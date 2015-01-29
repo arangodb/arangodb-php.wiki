@@ -96,13 +96,13 @@ This command will guide you through creating your composer.json config.
     Define your dependencies.
 
     Would you like to define your dependencies interactively [yes]? yes
-    Search for a package []: triagens/Arango
+    Search for a package []: triagens/arangodb
 
-    Found 3 packages matching triagens/Arango
+    Found 3 packages matching triagens/arangodb
 
-    [0] triagens/ArangoDb dev-master
-    [1] triagens/ArangoDb V0.1.1
-    [2] triagens/ArangoDb V0.0.1
+    [0] triagens/arangodb dev-master
+    [1] triagens/arangodb V0.1.1
+    [2] triagens/arangodb V0.0.1
 
     Enter package ## to add, or a couple if it is not listed []: 0
     Search for a package []:
