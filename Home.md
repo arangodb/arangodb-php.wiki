@@ -161,5 +161,5 @@ The ArangoDB PHP client's autoloader will only care about its own class files an
 <a name="supported_php_version"/a>
 ## Supported PHP versions:
 
-The client is tested on [Travis-CI](https://travis-ci.org/arangodb/arangodb-php) and runs happily on PHP 5.3, 5.4, 5.5, 5.6 and HHVM.
+The client is tested on [Travis-CI](https://travis-ci.org/arangodb/arangodb-php) and runs happily on PHP 5.5, 5.6 and HHVM.
 
