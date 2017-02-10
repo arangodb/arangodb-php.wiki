@@ -19,7 +19,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
 
 
 
-### Current Versions (3.0.x)
+### Current Versions (3.x)
 
 <table>
   <tr>
