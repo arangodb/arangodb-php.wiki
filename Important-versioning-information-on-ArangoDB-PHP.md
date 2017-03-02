@@ -29,7 +29,7 @@ Notice: The third level number of the version is not associated to ArangoDB's th
     <td>3.0.x</td><td>3.0.x through 3.0.x</td><td>This version in not backwards compatible due to changes in ArangoDB's API</td>
   </tr>
   <tr>
-    <td>3.1.x</td><td>3.1.x through 3.1.x</td><td>TBA</td>
+    <td>3.1.x</td><td>3.1.x through 3.1.x</td><td>This version in not backwards compatible due to changes in ArangoDB's API</td>
   </tr>
 </table>  
 <br>
