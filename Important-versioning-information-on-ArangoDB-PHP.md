@@ -3,8 +3,8 @@
 Since version 1.0 of this client, it will closely follow the ArangoDB versioning.
 That means that:
 
-- ArangoDB-PHP 3.1.x is on par with the functionality of ArangoDB 3.0.y
-- ArangoDB-PHP 3.2.x is on par with the functionality of ArangoDB 3.1.y
+- ArangoDB-PHP 3.2.x is on par with the functionality of ArangoDB 3.2.y
+- ArangoDB-PHP 3.3.x is on par with the functionality of ArangoDB 3.3.y
 etc...
 
 Notice: The third level number of the version is not associated to ArangoDB's third level number, as it states minor updates, bugfixes and patches to the client itself.
